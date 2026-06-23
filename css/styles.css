@@ -1290,6 +1290,43 @@ body {
   padding: 8rem 9% 4rem !important;
 }
 
+@media (max-width: 617px) {
+  .about-section {
+    padding: 4rem 3% 3rem !important;
+  }
+
+  .section-title {
+    font-size: 3rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .about-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+    align-items: stretch;
+  }
+
+  .image-slider {
+    height: 22rem;
+    width: 100%;
+  }
+
+  .image-box,
+  .text-box {
+    width: 100%;
+  }
+
+  .text-box p {
+    font-size: 1.4rem;
+    line-height: 1.8;
+  }
+
+  .primary-btn {
+    padding: 1rem 2.5rem;
+    font-size: 1.4rem;
+  }
+}
+
 .about-title {
   font-size: 4rem;
   text-align: center;
@@ -1634,7 +1671,7 @@ body {
 
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--main-color), #A39382);
+  background: linear-gradient(90deg, var(--main-color), #a39382);
   width: 0%;
   transition: width 0.3s ease;
   box-shadow: 0 0 1rem rgba(104, 93, 84, 0.5);
