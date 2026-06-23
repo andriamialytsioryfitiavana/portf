@@ -1,0 +1,8 @@
+[build]
+publish = "."
+command = ""
+
+[[redirects]]
+from = "/"
+to = "/page/index.html"
+status = 200

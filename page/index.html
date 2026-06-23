@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo">Fitahiana</a>
+
+      <i class="bx bx-menu" id="menu-icon"></i>
+      <nav class="navbar">
+        <a href="#home" class="action">Home</a>
+        <a href="#about" class="action">About</a>
+        <a href="#services" class="action">Services</a>
+        <a href="#portfolio" class="action">Portfolio</a>
+        <a href="#contact" class="action">Contact</a>
+      </nav>
+    </header>
+
+    <section class="section" id="home">
+      <div class="home-content">
+        <h3>Hello, it's me</h3>
+        <h1>Fitahiana Andriamialison</h1>
+        <h3><span>etudiant en langue étrangère</span></h3>
+        <!-- <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur ea
+          ratione minus eius reiciendis. Suscipit quasi, dignissimos rerum ipsam
+          quo laudantium praesentium, repellendus sed accusantium, iure dolore
+          nisi expedita aspernatur.
+        </p> -->
+
+        <div class="social-media">
+          <a
+            href="https://www.facebook.com/share/1DAx7SkfYg/?mibextid=wwXIfr"
+            target="_blank"
+            ><i class="bx bxl-facebook"></i
+          ></a>
+          <a href="https://www.tiktok.com/@sam_iraid" target="_blank"
+            ><i class="bx bxl-tiktok"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/sam__iraid?igsh=MXN6NHRzdXZnem1kMQ=="
+            target="_blank"
+            ><i class="bx bxl-instagram"></i
+          ></a>
+          <a href="https://wa.me/qr/5VK7FE5WO6POE" target="_blank"
+            ><i class="bx bxl-whatsapp"></i
+          ></a>
+        </div>
+        <a
+          href="../cv.pdf"
+          download="CV - Fitahiana Andriamialison.pdf"
+          class="btn"
+          id="download-cv-btn"
+          >Download CV</a
+        >
+        <div
+          class="download-progress"
+          id="download-progress"
+          style="display: none"
+        >
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <span class="progress-text" id="progress-text">0%</span>
+        </div>
+      </div>
+
+      <div class="home-img">
+        <img
+          src="../image/WhatsApp Image 2026-06-21 at 11.14.16.jpeg"
+          alt="Fitiana Andriamialison"
+        />
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-container">
+        <div class="about-img">
+          <img
+            src="../image/WhatsApp Image 2026-06-21 at 11.14.17.jpeg"
+            alt="Fitiana Andriamialison"
+          />
+        </div>
+        <div class="about-content">
+          <h2 class="heading">About <span>Me</span></h2>
+          <h3>profil</h3>
+          <p>
+            Créatif et polyvalent, j’ai une expérience en service client, je
+            poursuis l’apprentissage des langues étrangères et je crée du
+            contenu autour des jeux vidéo. J’aime allier communication et
+            créativité au quotidien.
+          </p>
+          <a href="" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+    <!-- **********************************portfolio***************************** -->
+
+    <!-- **************************servise ****************************** -->
+    <section class="services" id="services">
+      <h2 class="heading"><span>Expérience</span></h2>
+      <div class="services-container">
+        <div class="services-box">
+          <div class="service-card-img">
+            <img
+              src="../image/WhatsApp Image 2026-06-21 at 11.14.17 (2).jpeg"
+              alt="Service 1"
+            />
+          </div>
+          <div class="service-card-content">
+            <h3>Accompagnement client</h3>
+            <p>
+              Fournir des informations claires, répondre aux questions et
+              accompagner les clients dans leurs démarches avec
+              professionnalisme.
+            </p>
+            <a href="#" class="btn">Read More</a>
+          </div>
+        </div>
+        <div class="services-box">
+          <div class="service-card-img">
+            <img
+              src="../image/WhatsApp Image 2026-06-21 at 11.14.17 (1).jpeg"
+              alt="Service 2"
+            />
+          </div>
+          <div class="service-card-content">
+            <h3>Relation client</h3>
+            <p>
+              Créer des impactes positives grâce à une communication efficace,
+              une résolution rapide des demandes et un suivi de qualité.
+            </p>
+            <a href="#" class="btn">Read More</a>
+          </div>
+        </div>
+        <div class="services-box">
+          <div class="service-card-img">
+            <img
+              src="../image/WhatsApp Image 2026-06-21 at 11.14.27.jpeg"
+              alt="Service 3"
+            />
+          </div>
+          <div class="service-card-content">
+            <h3>Écoute active</h3>
+            <p>
+              Comprendre les attentes des clients afin de leur offrir un
+              accompagnement personnalisé.
+            </p>
+            <a href="#" class="btn">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="portfolio section" id="portfolio">
+      <h2 class="section-title">Etude linguistique</h2>
+      <div class="slider-wrapper">
+        <div class="slider-container">
+          <button class="slider-btn slider-prev" id="slider-prev">❮</button>
+          <div class="card-wrapper">
+            <ul class="card-list" id="card-list">
+              <li class="card-item">
+                <a href="#" class="card-link">
+                  <img
+                    src="../image/WhatsApp Image 2026-06-21 at 11.14.28.jpeg"
+                    alt="Card 1"
+                  />
+                  <div class="card-overlay">
+                    <p class="badge">汉字</p>
+                    <h2 class="card-title">
+                      Apprentissage des bases du chinois à travers les
+                      caractères, le vocabulaire et la prononciation. Découverte
+                      d’une nouvelle façon de penser la langue et de construire
+                      les phrases
+                    </h2>
+                    <i class="bx bx-right-arrow-alt card-icon"></i>
+                  </div>
+                </a>
+              </li>
+              <li class="card-item">
+                <a href="#" class="card-link">
+                  <img
+                    src="../image/WhatsApp Image 2026-06-22 at 19.24.36.jpeg"
+                    alt="Card 2"
+                  />
+                  <div class="card-overlay">
+                    <p class="badge">中国语言与文化</p>
+                    <h2 class="card-title">
+                      Étude du chinois en lien avec la culture. Compréhension
+                      des traditions, de la manière de communiquer et de la
+                      logique culturelle derrière la langue. Développement de la
+                      rigueur et de l’ouverture d’esprit.
+                    </h2>
+                    <i class="bx bx-right-arrow-alt card-icon"></i>
+                  </div>
+                </a>
+              </li>
+              <li class="card-item">
+                <a href="#" class="card-link">
+                  <img
+                    src="../image/WhatsApp Image 2026-06-21 at 21.28.58.jpeg"
+                    alt="Card 3"
+                  />
+                  <div class="card-overlay">
+                    <p class="badge">Langue anglaise</p>
+                    <h2 class="card-title">
+                      j'ai appris l'anglais afin de développer mes compétences
+                      en communication et d'accéder à davantage d'opportunités
+                      académiques et professionnelles. Cette langue m'a permis
+                      de gagner en confiance et d'élargir mes horizons.
+                    </h2>
+                    <i class="bx bx-right-arrow-alt card-icon"></i>
+                  </div>
+                </a>
+              </li>
+              <li class="card-item">
+                <a href="#" class="card-link">
+                  <img
+                    src="../image/WhatsApp Image 2026-06-21 at 11.14.17.jpeg"
+                    alt="Card 4"
+                  />
+                  <div class="card-overlay">
+                    <p class="badge">Multilingue</p>
+                    <h2 class="card-title">
+                      L'apprentissage des langues occupe une place importante
+                      dans mon parcours. Maîtriser plusieurs langues favorise
+                      l'ouverture d'esprit, facilite les échanges avec des
+                      personnes de différentes cultures et constitue un
+                      véritable avantage dans les études comme dans le monde
+                      professionne
+                    </h2>
+                    <i class="bx bx-right-arrow-alt card-icon"></i>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <button class="slider-btn slider-next" id="slider-next">❯</button>
+        </div>
+        <div class="slider-dots" id="slider-dots"></div>
+      </div>
+    </section>
+    <!-- section anglais  -->
+
+    <section class="anglais section" id="anglais">
+      <h2 class="section-title">Hobby</h2>
+      <div class="card">
+        <!-- Colonne Gauche -->
+        <div class="left-col">
+          <h1>Sims build</h1>
+          <div class="intro-text">
+            Créateur de constructions virtuelles sur Les Sims 4, conception de
+            maisons et d'espaces décorés. Grâce aux outils de construction et de
+            décoration du jeu, je réalise des projets inspirés de différents
+            styles architecturaux, en mettant l'accent sur le détail, la
+            créativité et l'expérience visuelle.
+          </div>
+
+          <div class="image-left-wrapper">
+            <div class="image-slider" id="hobby-slider">
+              <button class="slide-btn slide-prev" id="hobby-prev">❮</button>
+              <button class="slide-btn slide-next" id="hobby-next">❯</button>
+              <div class="slide-track">
+                <div class="slide-item">
+                  <img
+                    src="../image/WhatsApp Image 2026-06-21 at 21.51.22 (1).jpeg"
+                    alt="Modèle gauche 1"
+                  />
+                </div>
+                <div class="slide-item">
+                  <img
+                    src="../image/WhatsApp Image 2026-06-21 at 21.51.22 (3).jpeg"
+                    alt="Modèle gauche 2"
+                  />
+                </div>
+              </div>
+              <div class="slide-dots" id="hobby-dots"></div>
+            </div>
+          </div>
+        </div>
+        <!-- Colonne Droite -->
+        <div class="right-col">
+          <div class="image-right">
+            <img
+              src="../image/WhatsApp Image 2026-06-21 at 11.14.16 (1).jpeg"
+              alt="Modèle droite"
+            />
+          </div>
+        </div>
+        <!--  -->
+      </div>
+    </section>
+    <!-- ************************ objectif ************************** -->
+    <section class="about-section" id="objectif">
+      <h2 class="about-title">Objectif</h2>
+
+      <div class="about-wrapper">
+        <div class="image-box">
+          <div class="image-slider" id="about-slider">
+            <button class="slider-nav slider-prev" id="about-prev">❮</button>
+            <button class="slider-nav slider-next" id="about-next">❯</button>
+            <img
+              src="../image2/WhatsApp Image 2026-06-23 at 09.15.38 (1).jpeg"
+              class="slider-item active-slide"
+            />
+            <img
+              src="../image2/WhatsApp Image 2026-06-23 at 09.15.38.jpeg"
+              class="slider-item"
+            />
+            <img
+              src="../image2/WhatsApp Image 2026-06-23 at 09.15.39 (1).jpeg"
+              class="slider-item"
+            />
+            <img
+              src="../image2/WhatsApp Image 2026-06-23 at 09.15.39.jpeg"
+              class="slider-item"
+            />
+          </div>
+        </div>
+
+        <div class="text-box">
+          <p>
+            Transformer ma créativité développée à travers les Sims en
+            compétences réelles en design d’intérieur. Apprendre à concevoir des
+            espaces harmonieux et esthétiques avec une approche simple, moderne
+            et soignée. Construire un parcours polyvalent en combinant langues,
+            culture et créativité afin de développer des compétences utiles dans
+            différents domaines professionnels et créer mon propre style.
+          </p>
+          <a href="" class="primary-btn">Read More</a>
+        </div>
+      </div>
+    </section>
+    <!-- ************************ objectif ************************** -->
+
+    <footer class="main-footer">
+      <div class="footer-container">
+        <!-- Left section -->
+        <div class="footer-section footer-left">
+          <h3>STAY UP TO DATE</h3>
+          <p>
+            Suivez mes dernières créations et découvrez mes projets en langues
+            étrangères.
+          </p>
+          <div class="email-form">
+            <input type="email" placeholder="EMAIL" />
+            <button class="subscribe-btn">SUBSCRIBE</button>
+          </div>
+        </div>
+
+        <!-- Center logo -->
+        <div class="footer-logo">
+          <div class="logo-circle">F</div>
+          <p class="footer-tagline">Fitahiana Andriamialison</p>
+        </div>
+
+        <!-- Right section -->
+        <div class="footer-section footer-right">
+          <h3>NAVIGATE</h3>
+          <div class="footer-links">
+            <div class="links-col">
+              <a href="#home">HOME</a>
+              <a href="#services">SERVICES</a>
+              <a href="#portfolio">PORTFOLIO</a>
+            </div>
+            <div class="links-col">
+              <a href="#about">ABOUT</a>
+              <a href="#portfolio">FAQ</a>
+              <a href="#contact">CONTACT</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social icons -->
+      <div class="footer-social">
+        <a
+          href="https://www.instagram.com/sam__iraid?igsh=MXN6NHRzdXZnem1kMQ=="
+          target="_blank"
+          title="Instagram"
+          ><i class="bx bxl-instagram"></i
+        ></a>
+        <a
+          href="https://www.facebook.com/share/1DAx7SkfYg/?mibextid=wwXIfr"
+          target="_blank"
+          title="Facebook"
+          ><i class="bx bxl-facebook"></i
+        ></a>
+        <a
+          href="https://www.tiktok.com/@sam_iraid"
+          target="_blank"
+          title="TikTok"
+          ><i class="bx bxl-tiktok"></i
+        ></a>
+        <a
+          href="https://wa.me/qr/5VK7FE5WO6POE"
+          target="_blank"
+          title="WhatsApp"
+          ><i class="bx bxl-whatsapp"></i
+        ></a>
+      </div>
+    </footer>
+
+    <div class="service-modal" id="service-modal">
+      <div class="service-modal-content">
+        <button class="service-modal-close" id="service-modal-close">×</button>
+        <div class="service-modal-image">
+          <img src="" alt="" />
+        </div>
+        <div class="service-modal-text">
+          <h3 class="service-modal-title"></h3>
+          <p class="service-modal-desc"></p>
+        </div>
+      </div>
+    </div>
+    <script src="../js/script.js"></script>
+  </body>
+</html>
